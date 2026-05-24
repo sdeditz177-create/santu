@@ -1,0 +1,40 @@
+{
+  "leads": [
+    {
+      "id": "l1",
+      "studentName": "Aarav Patil",
+      "parentName": "Sunita Patil",
+      "phone": "+919876543210",
+      "interestedCourse": "IIT-JEE Foundation",
+      "class": "9",
+      "status": "Follow-up",
+      "leadType": "Serious",
+      "createdAt": "2026-05-20T10:30:00.000Z"
+    }
+  ],
+  "demoBookings": [
+    {
+      "id": "d1",
+      "studentName": "Aarav Patil",
+      "phone": "+919876543210",
+      "course": "IIT-JEE Foundation",
+      "preferredDate": "2026-05-26",
+      "preferredTime": "17:00",
+      "createdAt": "2026-05-20T11:00:00.000Z"
+    }
+  ],
+  "invoices": [],
+  "settings": {
+    "instituteName": "Vidyartha Career Institute",
+    "location": "FC Road, Shivaji Nagar, Pune, Maharashtra",
+    "timings": "Mon-Sat 8 AM-8 PM, Sun 9 AM-1 PM",
+    "contact": "+91 98765 43210",
+    "courses": [
+      { "name": "Class 1-10 Tuition", "fees": "₹2500/month" },
+      { "name": "Board Prep (11-12)", "fees": "₹4500/month" },
+      { "name": "IIT-JEE", "fees": "₹6500/month" },
+      { "name": "NEET", "fees": "₹6500/month" }
+    ],
+    "aiPrompt": "Warm Hinglish counsellor"
+  }
+}
